@@ -72,7 +72,7 @@ gem "slim-rails", "~> 4.0"
 
 gem "tailwindcss-rails", "~> 4.4"
 
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.22"
 
 gem 'active_interaction', '~> 5.0'
 gem "devise", "~> 5.0"
